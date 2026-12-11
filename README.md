@@ -1,10 +1,10 @@
 # Symmetry-resolved moment matching on unitary orbits
 
-Version **v1.0.0** contains the data, Python programs and exact certificates for Figures 1, 2 and S1 and Table S1. The main example is the half-filled six-site XNOR ring. A structural Haar draw tests statistical matching. A separate determinant constraint limits what the controlled dynamics can attain.
+This repository contains the data, Python code and computational certificates for the article and its supplemental material, including Figures 1, 2 and S1 and Table S1. The main example is the half-filled six-site XNOR ring. A structural Haar draw tests statistical matching. A separate determinant constraint limits what the controlled dynamics can attain.
 
 ## Reproduce the results
 
-Use the **v1.0.0** tag. The reference calculations used CPython 3.12.10 on a CPU. In a fresh virtual environment, run the following commands from the repository root.
+Download or clone this repository and open its root directory. The reference calculations used CPython 3.12.10 on a CPU. In a fresh virtual environment, run the following commands.
 
 ~~~sh
 python -m pip install -r requirements.txt

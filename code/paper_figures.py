@@ -12,7 +12,7 @@ out.mkdir(parents=True,exist_ok=True)
 def read(name):
     return list(csv.DictReader((root/'data/derived'/(name+'.tsv')).open(encoding='utf8'),delimiter='\t'))
 navy='#16344b';blue='#12638b';red='#b64926';green='#007b67';slate='#666977';gray='#d8dfe5'
-plt.rcParams.update({'font.family':'DejaVu Sans','mathtext.fontset':'dejavusans','axes.labelcolor':navy,
+plt.rcParams.update({'font.family':'DejaVu Sans','mathtext.fontset':'dejavusans','axes.labelcolor':'black','xtick.labelcolor':'black','ytick.labelcolor':'black','text.color':'black',
  'font.size':9.2,'axes.titlesize':10.5,'axes.titleweight':'bold','xtick.labelsize':8.4,'ytick.labelsize':8.4,
  'xtick.color':navy,'ytick.color':navy,'legend.fontsize':8.2,'legend.frameon':False,'lines.markersize':4.8,
  'axes.spines.top':False,'axes.spines.right':False,'axes.edgecolor':navy,'axes.linewidth':.75,
@@ -22,7 +22,7 @@ def panels(titles):
     fig,axes=plt.subplots(1,2,figsize=(7.3,3.08),layout='constrained')
     for i,(a,title) in enumerate(zip(axes,titles)):
         a.grid(True,axis='y',color=gray,lw=.6);a.tick_params(length=3)
-        a.set_title('('+chr(97+i)+')  '+title,loc='left',color=navy,pad=8)
+        a.set_title('('+chr(97+i)+')  '+title,loc='left',color='black',pad=8)
     return fig,axes
 def save(fig,name):
     fig.savefig(out/(name+'.png'),dpi=360,facecolor='white')
@@ -44,7 +44,7 @@ for event,col,mk,label in [('pooled',blue,'o','Pooled'),('separate',red,'s','Sep
                markerfacecolor='white' if event=='separate' else col)
 b.set_yscale('log');b.set_xlim(.205,1.03);b.set_xticks([.25,.5,.75,1.])
 b.set_ylim(4e-5,1.);b.set_xlabel(r'Active tolerance  $\epsilon$');b.set_ylabel('Hit probability')
-b.legend(loc='lower right',borderpad=.2);b.text(.225,.74,'Controls\nexcluded',va='top',color=navy,fontsize=8.2)
+b.legend(loc='lower right',borderpad=.2);b.text(.225,.74,'Controls\nexcluded',va='top',color='black',fontsize=8.2)
 save(fig,'reference')
 data=read('singular')
 def pts(n,N,label):
