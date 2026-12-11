@@ -22,9 +22,9 @@ Omit `--out` to use temporary storage. To retain output, give a new directory. T
 | --- | --- |
 | Figure 1(a), S11 | [Spin components, exact moments and phase counts](spin/README.md) for lengths 6, 8, 10 and 12. The plotted variance is the first diagonal covariance entry in [the exact moment records](data/raw/exact_moments.json). |
 | Figure 1(b), S4 and S11 | [Sampling code](code/obs6.py) and [131,072 paired draws](data/raw/obs6/trace_pairs.npy). PCG64 seed 467131029. The float64 array has axes draw, active component and trace order, with shape (131072, 2, 2). The same samples serve all tests. |
-| Table S1 | [Independent recount and finite-window integration](probability/README.md). Compare the five pairs of normalized probabilities in [the table](probability/results/table_s1.tsv) at six decimal places. |
+| Table S1 | [Independent recount and finite-window integration](probability/README.md). Compare the five pairs of normalized probabilities in [the table](probability/results/table_s1.tsv) at six decimal places in the archive. The submitted Table S1 displays these same values rounded to four decimal places. |
 | Figure 2, S6 and S7 | [Four-root quadrature](code/four_global.py), [three-root quadrature](code/edge3_global.py) and [local strips](code/edge_strip.py). The [plotted series](data/derived/singular.tsv) identify the source JSON for every point. |
-| Figure S1 | [Interior refinement](code/four_refine.py) and [wall refinement](code/edge3_refine.py). The last contacts occur at scaled parameters 5 and 11, respectively. |
+| Figure S1 | [Interior refinement](code/four_refine.py) and [wall refinement](code/edge3_refine.py). The legend uses the scaled parameter σ. The last contacts occur at σ = 5 and σ = 11, respectively, and the final right-panel setting 72/5 equals 14.4. |
 | S2–S7 | [Six-site Lie ranks, trace bounds and exact integral constants](certificates/six/README.md). |
 | S8 and S9 | [Eight-site spectral multiplicities and projected memory](certificates/physical/README.md). |
 

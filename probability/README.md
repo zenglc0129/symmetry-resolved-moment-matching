@@ -18,7 +18,7 @@ The four inputs are [the sample array](../data/raw/obs6/trace_pairs.npy), [its s
 
 | Included reference file | Contents |
 |---|---|
-| [table_s1.tsv](results/table_s1.tsv) | Five rows of normalized probabilities, rounded to six decimal places |
+| [table_s1.tsv](results/table_s1.tsv) | Five rows of normalized probabilities, rounded to six decimal places for validation. The submitted Table S1 displays four decimal places. |
 | [integrals.tsv](results/integrals.tsv) | Both probabilities, ratios, quadrature orders and successive changes for each of four refinements |
 | [constants.tsv](results/constants.tsv) | Coefficients obtained from the quadrature masses and the closed forms |
 | [wilson.tsv](results/wilson.tsv) | Counts, frequencies and confidence limits at nine tolerances for each of three events |

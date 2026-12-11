@@ -65,9 +65,9 @@ for ax in (a,b):
     ax.legend(loc='upper left');ax.yaxis.set_major_locator(MaxNLocator(nbins=6))
 save(fig,'singular')
 fig,(a,b)=panels(['Fourth trace, interior','Third trace, wall'])
-for n,N,ax,labels,vals in [(4,4,a,['cap1','cap4','cap5','cap6'],['1','4','5','6']),(3,3,b,['cap3','cap11','cap14.4'],['3','11','14.4'])]:
+for n,N,ax,labels,vals in [(4,4,a,['cap1','cap4','cap5','cap6'],['1','4','5','6']),(3,3,b,['cap3','cap11','cap14.4'],['3','11','72/5'])]:
     for i,(lab,v) in enumerate(zip(labels,vals)):
-        x,y=pts(n,N,lab);ax.plot(x,y,['-o','--s','-.^',':D'][i],color=[blue,red,green,slate][i],lw=1.35,markersize=4.3,label=r'$s='+v+'$')
+        x,y=pts(n,N,lab);ax.plot(x,y,['-o','--s','-.^',':D'][i],color=[blue,red,green,slate][i],lw=1.35,markersize=4.3,label=r'$\sigma='+v+'$')
     ax.set_yscale('log');ax.set_xlabel(r'$\log(1/w_'+str(n-1)+')$')
     ax.set_ylabel('Probability / width product')
     ax.legend(loc='center right',ncol=2,borderpad=.12,columnspacing=.9)
