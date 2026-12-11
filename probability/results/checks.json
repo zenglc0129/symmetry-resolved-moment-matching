@@ -1,0 +1,14 @@
+{
+  "draws": 131072,
+  "batch": 2048,
+  "seed": 467131029,
+  "bit_generator": "PCG64",
+  "maximum_unitarity_defect": 1.9984466054817145e-15,
+  "maximum_trace_difference": 3.3306690738754696e-16,
+  "largest_Wilson_endpoint_difference": 1.1102230246251565e-16,
+  "identical_masks": 27,
+  "maximum_leading_relative_gap": 1.7763568394002505e-15,
+  "maximum_final_absolute_change": 8.293365993949919e-14,
+  "separate_inside_Wilson_at_quarter": true,
+  "pooled_inside_Wilson_at_quarter": true
+}
